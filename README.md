@@ -6,9 +6,9 @@
 
 I build across the full stack while advocating for the developers who use our tools. My work involves shipping features and strengthening the loop between users and our product.
 
-- 🛠 Building: Full-stack features using JavaScript/TypeScript, React, and AWS infrastructure (Terraform).
+- 🛠 Building: Full-stack features using JavaScript/TypeScript, React, and AWS infrastructure.
 - 📣 Advocating: Serving as the bridge between engineering and our users through Developer Relations.
-- 💡 Focus: Clean code, responsive UI, and developer-centric product growth.
+- 📖 Learning: Currently exploring Three.js and 3D website experiences
 
 ### 📫 How to reach me
  - [LinkedIn](https://www.linkedin.com/in/danny-simms-2a14631a4/)
